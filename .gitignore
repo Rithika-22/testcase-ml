@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+venv/
+env/
+.venv/
+
+*.pkl
+*.joblib
+sample_tests.csv
+
+.idea/
+.vscode/
+.pytest_cache/
+Thumbs.db
